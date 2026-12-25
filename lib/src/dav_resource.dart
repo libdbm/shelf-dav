@@ -482,7 +482,7 @@ class DavResource {
     required final Uri destinationUri,
   }) async {
     if (destinationExisted) {
-      return Response(HttpStatus.noContent, body: 'Resource replaced');
+      return Response(HttpStatus.noContent);
     }
 
     // For files, include metadata in response
@@ -600,6 +600,6 @@ class DavResource {
       );
     }
 
-    return Response(HttpStatus.noContent, body: 'No Content');
+    return Response(HttpStatus.noContent);
   }
 }

@@ -137,7 +137,7 @@ class DavDirectoryResource extends DavResource {
         );
       }
 
-      return Response(HttpStatus.noContent, body: 'Collection deleted');
+      return Response(HttpStatus.noContent);
     } on DavValidationException catch (e) {
       return e.response;
     }
