@@ -85,7 +85,7 @@ class DavFileResource extends DavResource {
       if (await _file.exists()) {
         await _file.delete();
         await storage.removeAllProperties(_file.path);
-        return Response(HttpStatus.noContent, body: 'No content');
+        return Response(HttpStatus.noContent);
       }
       return Response.notFound('${request.url}');
     } on DavValidationException catch (e) {
